@@ -1,0 +1,5 @@
+# keep Linux line endings, even if the files are edited on Windows
+*.sh  text eol=lf
+*.py  text eol=lf
+*.txt text eol=lf
+*.md  text eol=lf

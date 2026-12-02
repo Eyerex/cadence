@@ -1,0 +1,8 @@
+# made on the player when it runs - not part of the release
+fonts/
+saved.json
+soundcloud-artists.json
+*.bak
+*.tmp
+*.part
+__pycache__/
