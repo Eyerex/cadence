@@ -5,6 +5,8 @@ a Raspberry Pi with a touch screen and a USB DAC that browses your library by co
 shows real VU meters and spectrum, rips CDs, and can send sound to Bluetooth speakers.
 A server edition runs the same screen on a headless Linux box for phones, tablets, PCs and TVs.
 
+![Cadence now playing: Mini Meters view, on the player's own screen](screenshots/now-playing.png)
+
 ## What it does
 
 - **Browse by cover:** an artist wall, album grids, album pages with formats and sample rates, search.
@@ -16,6 +18,17 @@ A server edition runs the same screen on a headless Linux box for phones, tablet
 - **CD ripper (optional):** cyanrip with MusicBrainz, AccurateRip and cover art.
 - **Bluetooth (optional):** send Cadence's sound to a Bluetooth speaker or headphones, or give one Bluetooth device a room of its own.
 - **Screensaver:** a drifting clock on the player's own screen when nothing is playing.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![The artist wall](screenshots/artists.png) | ![Streams: radio and the LMS apps](screenshots/streams.png) |
+| **The artist wall** - every album artist, A to Z | **Streams** - TVHeadend radio, BBC Sounds and the LMS apps |
+| ![Settings: Bluetooth](screenshots/bluetooth.png) | ![The CD ripper](screenshots/cd-ripper.png) |
+| **Bluetooth** - send the sound to a speaker or headphones, or make a room | **CD ripper** - pick the exact pressing, then rip |
+
+All taken on the player's own 1024 x 600 touch screen.
 
 ## Install
 
